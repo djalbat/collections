@@ -1,8 +1,8 @@
 
 
-                        term  ::=  argument ( "∩" | "∪" ) ` argument (-23)
+                        term  ::=  argument ( "∩" | "∪" ) ` argument (-43)
 
-                                |  "𝘦𝘭𝘦𝘮𝘦𝘯𝘵" "𝘰𝘧" ` argument          (22)
+                                |  "𝘦𝘭𝘦𝘮𝘦𝘯𝘵" "𝘰𝘧" ` argument          (42)
 
                                 |  "∅" 
 
